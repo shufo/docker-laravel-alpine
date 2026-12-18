@@ -1,4 +1,4 @@
-FROM php:8.3.36-fpm-alpine
+FROM php:8.3.37-fpm-alpine
 
 ENV EXT_REDIS_VERSION=6.1.0
 ENV EXT_IGBINARY_VERSION=3.2.16
